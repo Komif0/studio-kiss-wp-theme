@@ -1,0 +1,99 @@
+<!-- wp:template-part {"slug":"header","area":"header"} /-->
+
+<!-- wp:html -->
+<main class="container">
+  <section class="section" aria-label="Навигация по разделам">
+    <nav class="nav-links" aria-label="Разделы главной">
+      <a class="btn" href="#about-preview">О нас</a>
+      <a class="btn" href="#services">Наши услуги</a>
+      <a class="btn" href="#contacts-preview">Контакты</a>
+    </nav>
+  </section>
+
+  <section id="gallery" class="section" aria-label="Галерея работ">
+    <h2>Галерея работ</h2>
+    <div class="slider" data-autoslider>
+      <div class="slide"><div class="card-media">Фотосессия 1 — Портрет</div></div>
+      <div class="slide"><div class="card-media">Фотосессия 2 — Editorial</div></div>
+      <div class="slide"><div class="card-media">Фотосессия 3 — Свадьба</div></div>
+    </div>
+  </section>
+
+  <section id="services" class="section" aria-label="Наши услуги">
+    <h2>Наши услуги</h2>
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-media">Индивидуальная съёмка</div>
+        <div class="card-body">
+          <h3>Индивидуальная съёмка</h3>
+          <p class="price">5 000 ₽</p>
+          <a href="/services">Подробнее</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">Love Story</div>
+        <div class="card-body">
+          <h3>Love Story</h3>
+          <p class="price">8 500 ₽</p>
+          <a href="/services">Подробнее</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">Контент-съёмка</div>
+        <div class="card-body">
+          <h3>Контент-съёмка</h3>
+          <p class="price">12 000 ₽</p>
+          <a href="/services">Подробнее</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="studios" class="section" aria-label="Интерьерные студии">
+    <h2>Интерьерные студии</h2>
+    <div class="slider" data-autoslider>
+      <div class="slide">
+        <div class="card-body">
+          <h3>Зал Loft</h3>
+          <p>Высокие окна, кирпичная кладка и естественный свет.</p>
+          <p class="price">2 200 ₽ / час</p>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="card-body">
+          <h3>Зал Minimal</h3>
+          <p>Циклорама, светлая мебель и студийный импульсный свет.</p>
+          <p class="price">1 900 ₽ / час</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="section" aria-label="Заказать мероприятие">
+    <h2>Заказать мероприятие</h2>
+    <form class="booking-form" data-booking-form>
+      <input type="text" name="event" placeholder="Мероприятие" required>
+      <input type="text" name="fullname" placeholder="ФИО" required>
+      <input type="tel" name="phone" placeholder="Телефон" required>
+      <input type="email" name="email" placeholder="Электронная почта" required>
+      <input type="date" name="date" required>
+      <button class="btn full" type="submit">Отправить</button>
+      <p class="full" data-booking-status aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section id="about-preview" class="section">
+    <h2>О нас</h2>
+    <p>StudioKiss — пространство для съёмок с продуманным светом и атмосферой.</p>
+    <a href="/about">Открыть страницу «О нас»</a>
+  </section>
+
+  <section id="contacts-preview" class="section">
+    <h2>Контакты</h2>
+    <p>г. Москва, ул. Примерная, д. 10 · +7 (999) 123-45-67 · hello@studiokiss.ru</p>
+    <a href="/contacts">Все контакты</a>
+  </section>
+</main>
+<!-- /wp:html -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer"} /-->
