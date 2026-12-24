@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "bg", "color": "#faf8f6", "name": "Фон" },
+        { "slug": "surface", "color": "#ffffff", "name": "Карточка" },
+        { "slug": "ink", "color": "#1b1918", "name": "Текст" },
+        { "slug": "accent", "color": "#b85d43", "name": "Акцент" }
+      ]
+    },
+    "layout": {
+      "contentSize": "1240px",
+      "wideSize": "1366px"
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Шапка", "area": "header" },
+    { "name": "footer", "title": "Футер", "area": "footer" }
+  ]
+}
