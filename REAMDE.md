@@ -9,3 +9,6 @@
 4. `feat: add front-page and inner page templates`
 5. `feat: add client-side filter, pagination and slider`
 6. `docs: add local WordPress verification notes`
+
+
+![StudioKiss Preview](./screenshot.png)
