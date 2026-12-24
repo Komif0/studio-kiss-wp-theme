@@ -1,14 +1,12 @@
 # StudioKiss — WordPress Theme
 
 Учебный проект: собственная адаптивная тема WordPress для фотостудии «StudioKiss» (главная страница, внутренние разделы, фильтрация услуг, пагинация, форма заказа мероприятия и адаптив под 375px / 768px / 1366px).
+Это простейшая тема для WP, в ней есть всё, что WordPress требует от современной блочной темы:
 
-## План коммитов
-1. `chore: init repo, gitignore and readme`
-2. `feat: add theme metadata, theme.json and base styles`
-3. `feat: add header and footer template parts`
-4. `feat: add front-page and inner page templates`
-5. `feat: add client-side filter, pagination and slider`
-6. `docs: add local WordPress verification notes`
-
+правильная структура папок (parts/, templates/, assets/);
+дизайн-система в theme.json (палитра, шрифты);
+адаптивная вёрстка под три брейкпоинта (375px, 768px, 1366px);
+интерактив на чистом JS (main.js — слайдер, фильтрация, пагинация, форма);
+подключение ассетов через functions.php и screenshot.png.
 
 ![StudioKiss Preview](./screenshot.png)
